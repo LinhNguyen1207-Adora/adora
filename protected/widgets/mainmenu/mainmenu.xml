@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>mainmenu</name>
+	<title>Main Menu</title>
+	<author>Trần Ánh</author>
+	<creationDate>6-7-2012</creationDate>
+	<copyright>Trần Ánh</copyright>
+	<license>Trần Ánh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển thị menu</description>
+	<config>
+		<fields name="params">
+				<field name="menutype" 
+						type="model" 
+						plugin="Menu/menuTypeOptions"
+						default="main-menu"
+						label="Menu"
+				/>
+			<field name="ulid" type="text"
+					default=""
+					label="ul.id"
+					description="Id for ul menu" />
+			<field name="ulclass" type="text"
+					default=""
+					label="ul.class"
+					description="Id for ul menu" />
+			<field
+					name="layout"
+					type="dropdown"
+					default="default"
+					label="Layout"
+					description="Layout display" >
+					<option value="default">Default</option>
+					<option value="horizon">Horizon</option>
+					<option value="vertical">Vertical</option>
+				</field>
+		</fields>
+	</config>
+</extension>

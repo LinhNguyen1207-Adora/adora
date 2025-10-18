@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdg_content_slick_slider</name>
+	<title>Bài viết Content Slider => Hiển thị slider bài viết slickslider</title>
+	<author>Tran Anh</author>
+	<creationDate>2017</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển thị slider bài viết theo thể loại</description>
+	<config>
+		<fields name="params">
+				<field name="catid" type="model"
+					plugin="Categories/getOptions"
+					default="0"
+					label="Chọn thể loại"
+					description="Chọn danh mục hiển thị" />
+				<field
+					name="limit"
+					type="text"
+					default="10"
+					label="Limit"
+					description="Limit" />
+				<field
+					name="wordcount"
+					type="text"
+					default="10"
+					label="Số từ"
+					description="Số từ hiển thị" />
+				<field
+					name="width_thumb"
+					type="text"
+					default="100px"
+					label="Chiều rộng"
+					description="Chiều rộng" />
+				<field
+					name="height_thumb"
+					type="text"
+					default="100px"
+					label="Chiều cao"
+					description="Chiều cao" />
+			<field
+					name="dotsshow"
+					type="dropdown"
+					default="0"
+					label="Dots show"
+					description="Dots show" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+				<field
+					name="arrowsshow"
+					type="dropdown"
+					default="1"
+					label="Arrows show"
+					description="Arrows show" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+			<field
+					name="autoplay"
+					type="dropdown"
+					default="1"
+					label="Auto Play"
+					description="Auto Play" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+				<field
+					name="slidesToShow"
+					type="text"
+					default="1"
+					label="SlidesToShow"
+					description="slidesToShow" />
+				<field
+					name="slidesToScroll"
+					type="text"
+					default="1"
+					label="SlidesToScroll"
+					description="slidesToScroll" />
+				<field
+					name="autoplaySpeed"
+					type="text"
+					default="2000"
+					label="SutoplaySpeed"
+					description="autoplaySpeed" />
+				<field
+					name="speed"
+					type="text"
+					default="300"
+					label="Speed"
+					description="speed" />
+				<field
+					name="slideamination"
+					type="dropdown"
+					default="0"
+					label="Animation Fade"
+					description="Arrows show" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+				<field
+					name="showitemtitle"
+					type="dropdown"
+					default="0"
+					label="Hiển thị tiêu đề"
+					description="Hiển thị tiêu đề" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+			<field
+					name="breakpoint1024"
+					type="text"
+					default="3"
+					label="Show Item 1024"
+					description="Show item 1024" />
+			<field
+					name="breakpoint800"
+					type="text"
+					default="2"
+					label="Show Item 800"
+					description="Show item 800" />
+			<field
+					name="breakpoint600"
+					type="text"
+					default="2"
+					label="Show Item 600"
+					description="Show item 600" />
+			<field
+					name="breakpoint480"
+					type="text"
+					default="1"
+					label="Show Item 480"
+					description="Show item 480" />
+		</fields>
+	</config>
+</extension>

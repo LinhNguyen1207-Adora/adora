@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>custom</name>
+	<title>Nội dung HTML</title>
+	<author>Tran Anh</author>
+	<creationDate>2012</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Chuc nang hien thi noi dung HTML</description>
+	<config>
+		<fields name="params">
+			<field
+					name="header_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả đầu trang"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả cuối trang"
+					description="Text Footer" />
+		</fields>
+	</config>
+</extension>

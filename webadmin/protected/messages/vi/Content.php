@@ -1,0 +1,27 @@
+<?php 
+return array(
+	'Contents'=>'Nội dung',
+	'Create Content'=>'Bài viết mới',
+	'Title'=>'Tiêu đề',
+	'Alias'=>'Tiêu đề không dấu',
+	'Catid'=>'Thể loại',
+	'State'=>'Trạng thái',
+	'Introtext'=>'Giới thiệu',
+	'Fulltext'=>'Nội dung chính',
+	'Featured'=>'Bài tiêu biểu',
+	'Language'=>'Ngôn ngữ',
+	'Metakey'=>'Từ khóa SEO',
+	'Metadesc'=>'Mô tả SEO',
+	'Update Content'=>'Cập nhật bài viết',
+	'View Content'=>'Thông tin bài viết',
+	'Manage Contents'=>'Danh sách bài viết',
+	'Created'=>'Ngày đăng',
+	'Images'=>'Ảnh đại diện',
+	'Select image'=>'Chọn ảnh',
+	'Hits'=>'Xem',
+	'Ordering'=>'Sắp xếp',
+	'Category Order'=>'Thể loại khác',
+	'Select Order category'=>'Chọn thể loại khác cho bài viết',
+	'Error copy article.'=>'Lỗi sao chép bài viết.',
+);
+?>

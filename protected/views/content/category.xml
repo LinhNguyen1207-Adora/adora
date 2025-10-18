@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Nội dung => Hiển thị bài viết dạng Blog</name>
+	<controller>content</controller>
+	<action>category</action>
+	<description>Hiển thị danh sách bài viết dạng Blog</description>
+	<config>
+		<fields name="params">
+			<field name="catid" type="model"
+					plugin="Categories/getOptionsDynamic"
+					filter="html"
+					default="0"
+					label="Chọn thể loại"
+					description="Chọn danh mục hiển thị" />
+			<field name="showchild"
+					type="radio"
+					default="0"
+					label="Hiện thị thể loại con"
+					description="Hiện thị thể loại con" >
+					<option value="0">Không</option>
+					<option value="1">Có</option>
+				</field>		
+					
+			<field name="num_columns" type="text"
+					default="1"
+					label="Cột"
+					description="Item display on page" />
+			<field name="num_words" type="text"
+					default="50"
+					label="Số từ"
+					description="Số từ hiển thị" />
+			<field name="limit" type="text"
+					default="10"
+					label="Phân trang"
+					description="Item display on page" />
+				<field name="sortdir"
+					type="dropdown"
+					default=" id desc"
+					label="Sắp xếp"
+					description="Sắp xếp bài viết" >
+					<option value="id desc">Bài viết mới</option>
+					<option value="ordering asc, id desc">Theo chỉ số</option>
+					<option value="modified desc, id desc">Ngày cập nhật</option>
+				</field>	
+				<field
+					name="header_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Header"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Footer"
+					description="Text Footer" />
+		</fields>
+	</config>
+</extension>

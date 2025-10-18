@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>breadcrumb</name>
+	<title>BreadCrumb chỉ mục</title>
+	<author>Tran Anh</author>
+	<creationDate>2012</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Desc Module</description>
+	<config>
+		<fields name="params">
+			<field name="moduleclass_sfx" type="text"
+					default=""
+					label="Mod Class sfx"
+					description="Mod Class sfx" />
+		</fields>
+	</config>
+</extension>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Liên Hệ => Form gửi thông tin liên hệ</name>
+	<controller>contact</controller>
+	<action>index</action>
+	<description>Hiển thị form gửi thông tin liên hệ</description>
+	<config>
+		<fields name="params">
+			<field name="idarticle" type="article"
+					default="0"
+					label="Bài viết kèm theo"
+					description="Chọn bài viết hiển thị" />
+			<field name="name" type="text"
+					default="Trần Ánh"
+					label="Name"
+					description="Name" />
+			<field name="mobile" type="text"
+					default=""
+					label="Di động"
+					description="Số di động" />
+			<field name="telephone" type="text"
+					default=""
+					label="ĐT bàn"
+					description="Điện thoại cố định" />
+			<field name="fax" type="text"
+					default=""
+					label="Fax"
+					description="Số fax" />
+			<field name="email_to" type="text"
+					default="anhtranit@gmail.com"
+					label="Email nhận"
+					description="Email nhận tin" />
+			<field name="webpage" type="text"
+					default=""
+					label="Địa chỉ URL web"
+					description="Địa chỉ website" />
+			<field name="address" type="text"
+					default=""
+					label="Địa chỉ cty"
+					description="Địa chỉ cty doanh nghiệp" />
+			<field name="showgmap"
+					type="radio"
+					default="0"
+					label="Hiện bản đồ Gmap"
+					description="Hiện bản đồ Gmap" >
+					<option value="0">Không</option>
+					<option value="1">Có</option>
+				</field>
+			<field
+					name="mapcode"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Code nhúng bản đồ"
+					description="Code nhúng bản đồ" />
+		</fields>
+	</config>
+</extension>

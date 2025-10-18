@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Sản phẩm => Hiển thị tất cả sản phẩm trang chủ</name>
+	<controller>shopproduct</controller>
+	<action>home</action>
+	<description>Hiển thị tất cả sản phẩm ra trang chủ</description>
+	<config>
+		<fields name="params">
+			<field name="catid" type="model"
+					plugin="ShopCategories/getOptions"
+					multiple="true"
+					size="10"
+					default="0"
+					label="Chọn thể loại"
+					description="Chọn danh mục hiển thị" />
+			<field name="num_columns" type="text"
+					default="1"
+					label="Cột"
+					description="Item display on page" />
+			<field name="num_words" type="text"
+					default="50"
+					label="Số từ"
+					description="Số từ hiển thị" />
+			<field name="limit" type="text"
+					default="10"
+					label="Phân trang"
+					description="Item display on page" />
+				<field name="sortdir"
+					type="dropdown"
+					default=" id desc"
+					label="Sắp xếp"
+					description="Sắp xếp bài viết" >
+					<option value="id desc">Bài viết mới</option>
+					<option value="ordering asc, id desc">Theo chỉ số</option>
+					<option value="modified desc, id desc">Ngày cập nhật</option>
+				</field>	
+				<field
+					name="header_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Header"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Footer"
+					description="Text Footer" />
+		</fields>
+	</config>
+</extension>

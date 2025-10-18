@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Thành Viên => Đăng ký thành viên</name>
+	<controller>user</controller>
+	<action>register</action>
+	<description>Hiển thị Form đăng ký thành viên</description>
+	<config>
+		<fields name="params">
+				<field
+					name="header_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả đầu trang"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả cuối trang"
+					description="Text Footer" />
+		
+		</fields>
+	</config>
+</extension>

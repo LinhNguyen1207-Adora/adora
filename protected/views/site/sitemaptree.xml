@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>SiteMap => Site map hiển thị dạng cây thư mục</name>
+	<controller>site</controller>
+	<action>sitemaptree</action>
+	<description>SiteMap hiển thị dạng cây thư mục Menu</description>
+	<config>
+		<fields name="params">
+				<field name="menutype" 
+					type="model" 
+						plugin="Menu/menuTypeOptions"
+						default="main-menu"
+						label="Menu"
+				/>
+				<field
+					name="header_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Header"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Footer"
+					description="Text Footer" />
+		</fields>
+	</config>
+</extension>

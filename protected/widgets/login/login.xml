@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>login</name>
+	<title>Đăng Nhập</title>
+	<author>Tran Anh</author>
+	<creationDate>18-7-2012</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Desc Đăng nhập</description>
+	<config>
+		<fields name="params">
+				<field
+					name="header_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Header"
+					description="Text Header" />
+
+				<field
+					name="footer_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Footer"
+					description="Text Footer" />
+				<field
+					name="layout"
+					type="dropdown"
+					default="frm"
+					label="Layout"
+					description="Layout" >
+					<option value="link">Link</option>
+					<option value="frm">Form</option>
+				</field>
+		</fields>
+	</config>
+</extension>

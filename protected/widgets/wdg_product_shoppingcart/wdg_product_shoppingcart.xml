@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdg_product_shoppingcart</name>
+	<title>Sản phẩm ==> Giỏ hàng</title>
+	<author>Tran Anh</author>
+	<creationDate>2015</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Module hiển thị thông tin giỏ hàng</description>
+	<config>
+		<fields name="params">
+				<field
+					name="header_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Header"
+					description="Text Header" />
+
+				<field
+					name="footer_text"
+					type="textarea"
+					filter="safehtml"
+					rows="3"
+					cols="40"
+					default=""
+					label="Text Footer"
+					description="Text Footer" />
+
+			<field name="moduleclass_sfx" type="text"
+					default=""
+					label="Mod Class sfx"
+					description="Mod Class sfx" />
+	
+		</fields>
+	</config>
+</extension>

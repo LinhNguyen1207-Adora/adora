@@ -1,0 +1,67 @@
+<?php
+/* @var $this FilemanagerController */
+
+$this->breadcrumbs=array(
+	'Filemanager',
+);
+
+Yii::app()->clientScript->registerScriptFile(BASE_URL.'/ckfinder/ckfinder.js');
+
+?>
+<style type="text/css">
+		#ckfinder {
+			margin: 0;
+			padding: 0;
+			border: 0;
+			width: 100%;
+			height: 450px;
+			overflow: hidden;
+		}
+	</style>
+<div class="CKFinderFrameWindow">
+	<div id="ckfinder"></div>
+	<script type="text/javascript">
+//<![CDATA[
+// This is a sample function which is called when a file is selected in CKFinder.
+function showFileInfo( fileUrl, data, allFiles )
+{
+	var msg = 'The last selected file is: <a href="' + fileUrl + '">' + fileUrl + '</a><br /><br />';
+	// Display additional information available in the "data" object.
+	// For example, the size of a file (in KB) is available in the data["fileSize"] variable.
+	if ( fileUrl != data['fileUrl'] )
+		msg += '<b>File url:</b> ' + data['fileUrl'] + '<br />';
+	msg += '<b>File size:</b> ' + data['fileSize'] + 'KB<br />';
+	msg += '<b>Last modified:</b> ' + data['fileDate'];
+
+	if ( allFiles.length > 1 )
+	{
+		msg += '<br /><br /><b>Selected files:</b><br /><br />';
+		msg += '<ul style="padding-left:20px">';
+		for ( var i = 0 ; i < allFiles.length ; i++ )
+		{
+			// See also allFiles[i].url
+			msg += '<li>' + allFiles[i].data['fileUrl'] + ' (' + allFiles[i].data['fileSize'] + 'KB)</li>';
+		}
+		msg += '</ul>';
+	}
+	// this = CKFinderAPI object
+	this.openMsgDialog( "Selected file", msg );
+}
+(function()
+{
+		var config = {};
+		var get = CKFinder.tools.getUrlParam;
+	
+		// Always use 100% width and height when nested using this middle page.
+		config.width = config.height = '100%';
+
+		var ckfinder = new CKFinder( config );
+		ckfinder.selectActionFunction = showFileInfo;
+		//CKFINDER.basePath
+		
+		
+		ckfinder.replace( 'ckfinder', config );
+})();
+//]]>
+	</script>
+</div>

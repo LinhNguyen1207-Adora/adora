@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdget_allcontacus_fancy</name>
+	<title>All Contact Us => Hỗ trợ trực tuyến đa phương tiện</title>
+	<author>Trần Ánh</author>
+	<creationDate>2019</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển chức năng liên hệ tổng hợp</description>
+	<config>
+		<fields name="params">
+			<field
+				name="arCuMessages"
+				type="textarea"
+				rows="3"
+				default="Xin chào Nếu bạn cần tư vấn, hỗ trợ Chúng tôi luôn ở đây nhé!"
+				label="Lời chào"
+				description="Lời chào" />
+			<field
+				name="fbmessenger"
+				type="textarea"
+				rows="3"
+				default="Messenger \r\nhttps://m.me/trananh.nhadat \r\n#567AFF"
+				label="Chat FB Messenger"
+				description="Chat FB Messenger" />
+			<field
+				name="chatzalo"
+				type="textarea"
+				rows="2"
+				default="0901326729 \r\n#FF643A"
+				label="Chat Zalo Phone"
+				description="Chat Zalo Phone" />
+			<field
+				name="chatviber"
+				type="textarea"
+				rows="2"
+				default="0901326729 \r\n#812379"
+				label="Chat Viber Phone"
+				description="Chat Viber Phone" />
+			<field
+				name="callhotline"
+				type="textarea"
+				rows="2"
+				default="0901326729 \r\n#3EB891"
+				label="Phone Hotline"
+				description="Phone Hotline" />
+			<field
+				name="sendemail"
+				type="textarea"
+				rows="2"
+				default="anhtranit@gmail.com \r\n#3EB000"
+				label="Gửi Email"
+				description="Gửi Email" />
+			<field
+				name="skypechat"
+				type="textarea"
+				rows="2"
+				default="trananhqn \r\n#1C9999"
+				label="Skype Chat"
+				description="Skype Chat" />	
+			<field
+					name="themecolor"
+					type="text"
+					label="Màu nền"
+					default="#EA3000"
+					description="Màu nền giao diện" />
+			<field
+					name="allctalign"
+					type="dropdown"
+					default="right"
+					label="Vị trí hiển thị"
+					description="" >
+					<option value="right">Phải</option>
+					<option value="left">Trái</option>
+				</field>
+			<field
+					name="typesupport"
+					type="dropdown"
+					default="0"
+					label="Kiểu hiển thị"
+					description="">
+					<option value="0">Mặc Định</option>
+					<option value="1">Hiển thị tất cả</option>
+				</field>
+		</fields>
+	</config>
+</extension>

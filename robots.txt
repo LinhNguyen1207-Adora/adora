@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /administrator/
+Disallow: /css/
+Disallow: /framework/
+Disallow: /images/
+Disallow: /protected/
+Disallow: /tmp/
+

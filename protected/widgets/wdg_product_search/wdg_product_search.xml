@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdg_product_search</name>
+	<title>Sản phẩm => Tìm kiếm sản phẩm</title>
+	<author>Tran Anh</author>
+	<creationDate>2015</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Tìm kiếm nội dung bài viết</description>
+	<config>
+		<fields name="params">
+				<field
+					name="hotline"
+					type="text"
+					default=""
+					label="Hotline"
+					description="Hotline" />
+				<field
+					name="width"
+					type="text"
+					default=""
+					label="Chiều rộng"
+					description="Chiều rộng" />
+				<field
+					name="height"
+					type="text"
+					default=""
+					label="Chiều cao"
+					description="Chiều cao" />
+				
+
+		</fields>
+	</config>
+</extension>

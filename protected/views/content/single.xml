@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Nội dung => Hiển thị bài viết đơn</name>
+	<controller>content</controller>
+	<action>single</action>
+	<description>Hiển thị 1 bài viết đơn cho danh mục</description>
+	<config>
+		<fields name="params">
+			<field name="id" type="article"
+					default=""
+					label="Bài Viết"
+					description="Chọn bài viết hiển thị" />
+				<field
+					name="showtags"
+					type="radio"
+					default="0"
+					label="Hiện thẻ Tags"
+					description="Hiển thị thẻ Tags cho menu bài viết" >
+					<option value="0">Không</option>
+					<option value="1">Có</option>
+				</field>
+				<field
+					name="header_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả đầu trang"
+					description="Text Header" />
+				<field
+					name="footer_text"
+					type="textarea"
+					rows="3"
+					cols="40"
+					default=""
+					label="Mô tả cuối trang"
+					description="Text Footer" />
+		
+		</fields>
+	</config>
+</extension>

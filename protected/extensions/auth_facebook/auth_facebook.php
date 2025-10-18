@@ -1,0 +1,112 @@
+<?php
+//facebook login
+class auth_facebook extends CWidget{
+
+    public $appId = '';
+    public $status = true;
+    public $cookie = true;
+    public $xfbml  = true;
+    public $oauth  = true;
+    public $userSession;
+    public $facebookButtonTitle = "Đăng nhập bằng Facebook";
+    public $fbLoginButtonId     = "fb_login_button_id";
+    public $logoutButtonId      = "your_logout_button_id";
+    public $facebookLoginUrl    = "user/facebooklogin";
+    public $facebookPermissions = "email,user_likes";
+    public $path = '';
+	
+    /**
+    * Run Widget
+    */
+    public function run()
+    {
+		$params = At::param();
+		$atauth_provider = $params['atauth'];
+		$assetsPath = dirname(__FILE__). '/assets';
+		$assetsUrl = Yii::app()->assetManager->publish($assetsPath, false, -1, YII_DEBUG);
+		$this->path = $assetsUrl;
+		
+		$this->appId = $atauth_provider['facebook']['client_id'];
+        $this->facebookLoginUrl     = Yii::app()->createAbsoluteUrl($this->facebookLoginUrl);
+        $this->userSession          = Yii::app()->session->sessionID;
+        $this->renderJavascript();
+        $this->render('login');
+    }
+    
+    
+    /**
+    * Render necessary facebook  javascript
+    */
+    private function renderJavascript()
+    {
+		$csrfTokenName = Yii::app()->request->csrfTokenName;
+		$csrfToken = Yii::app()->request->csrfToken;
+$script=<<<EOL
+        window.fbAsyncInit = function() {
+            FB.init({   appId: '{$this->appId}', 
+                        status: {$this->status}, 
+                        cookie: {$this->cookie},
+                        xfbml: {$this->xfbml},
+                        oauth: {$this->oauth}
+            });
+
+            function updateButton(response) {
+
+                var b = document.getElementById("{$this->fbLoginButtonId}");        
+                    b.onclick = function(){
+                        FB.login(function(response) {
+                                    if(response.authResponse) {
+											var access_token =   FB.getAuthResponse()['accessToken'];
+                                            FB.api('/me', function(user) {
+                                                $.ajax({
+                                                    type : 'post',
+                                                    url  : '{$this->facebookLoginUrl}',
+                                                    data : ( { 
+														name	: user.name,
+                                                        first_name     :   user.first_name, 
+                                                        last_name  :   user.last_name,
+                                                        username :   user.username,
+                                                        id       :   user.id, 
+                                                        email    :   user.email,
+														link	: user.link,
+														gender	 : user.gender,
+														locale	: user.locale,
+														access_token: access_token,
+                                                        session  :   "{$this->userSession}",
+														'{$csrfTokenName}':'{$csrfToken}'
+                                                    } ),
+                                                    dataType : 'json',
+                                                    success : function( data ){
+                                                        if( data.error == 0){
+                                                            window.location.href = data.redirect;
+                                                        }else{
+                                                            alert( data.message );
+                                                            FB.logout();
+                                                        }
+                                                    }
+                                                });
+
+                                            });	   
+                                    }
+                        }, {scope: '{$this->facebookPermissions}'});	
+                    }
+                
+            }
+                        
+            FB.getLoginStatus(updateButton);
+            FB.Event.subscribe('auth.statusChange', updateButton);	
+
+            var c = document.getElementById("{$this->logoutButtonId}");
+            if(c){
+             	   c.onclick = function(){
+                    FB.logout();
+                }
+            }
+        };
+		 (function(d){var e,id = "fb-root";if( d.getElementById(id) == null ){e = d.createElement("div");e.id=id;d.body.appendChild(e);}}(document));
+        (function(d){var js, id = 'facebook-jssdk', ref = d.getElementsByTagName('script')[0];if (d.getElementById(id)) {return;} js = d.createElement('script'); js.id = id; js.async = true; js.src = "//connect.facebook.net/vi_VN/all.js"; ref.parentNode.insertBefore(js, ref); }(document));
+EOL;
+
+        Yii::app()->clientScript->registerScript('facebook-connect',$script,  CClientScript::POS_END );
+    }
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdg_content_grid</name>
+	<title>Hhiển thị bài viết dạng Grid => Hiển thị theo thể loại grid</title>
+	<author>Tran Anh</author>
+	<creationDate>2014</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển thị danh sách bài viết dạng grid theo thể loại</description>
+	<config>
+		<fields name="params">
+				<field name="catid" type="model"
+					plugin="Categories/getOptions"
+					default="0"
+					label="Chọn thể loại"
+					description="Chọn danh mục hiển thị" />
+				<field
+					name="limit"
+					type="text"
+					default="10"
+					label="Limit"
+					description="Limit" />
+				<field
+					name="numcolumn"
+					type="text"
+					default="col-xs-12 col-sm-4 col-md-4"
+					label="Số cột"
+					description="Số cột hiển thị" />
+				<field
+					name="wordcount"
+					type="text"
+					default="10"
+					label="Số từ"
+					description="Số từ hiển thị" />
+				<field
+					name="width_thumb"
+					type="text"
+					default="100px"
+					label="Chiều rộng"
+					description="Chiều rộng" />
+				<field
+					name="height_thumb"
+					type="text"
+					default="100px"
+					label="Chiều cao"
+					description="Chiều cao" />	
+		</fields>
+	</config>
+</extension>

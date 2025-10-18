@@ -1,0 +1,64 @@
+/*_____________________________________________ Start - Global Styles _____________________________________________*/
+
+* {
+margin: 0;
+padding: 0;
+}
+
+
+#jCarouselLiteDemo .carousel  {
+padding: 10px 0 0 0;
+margin: 0 0 20px 10px;
+position: relative;     
+}            
+#jCarouselLiteDemo .carousel a{
+-webkit-transition: all 0.3s ease;
+-moz-transition: all 0.3s ease;
+-ms-transition: all 0.3s ease;
+-o-transition: all 0.3s ease;
+transition: all 0.3s ease;
+display: block;
+float: left;
+width: 30px;
+height: 143px;
+text-decoration: none;
+}
+#jCarouselLiteDemo .carousel a.next {
+
+background: url("next.png") no-repeat;
+
+}
+#jCarouselLiteDemo .carousel a.prev {
+background: url("prev.png") no-repeat;
+}
+#jCarouselLiteDemo .carousel a.next:hover {
+	margin-right:30px;
+}
+#jCarouselLiteDemo .carousel a.prev:hover {
+
+}    
+#jCarouselLiteDemo .carousel a:hover, 
+#jCarouselLiteDemo .carousel a:active {
+border: none;
+outline: none;
+}                 
+#jCarouselLiteDemo .carousel .jCarouselLite {
+border: 1px solid black;
+float: left;
+background-color: #dfdfdf;
+
+/* Needed for rendering without flicker */
+position: relative;
+visibility: hidden;
+left: -5000px;
+}
+#jCarouselLiteDemo .carousel ul {
+margin: 0;
+}
+#jCarouselLiteDemo .carousel li img, 
+#jCarouselLiteDemo .carousel li p {
+background-color: #fff;
+width: 150px;
+height: 118px;
+margin: 10px;
+}

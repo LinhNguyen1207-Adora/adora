@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>tagcloud</name>
+	<title>TagCloud => Chức năng hiển thị từ khóa Tags Bài viết và Sản phẩm</title>
+	<author>Tran Anh</author>
+	<creationDate>2014</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Chức năng hiển thị từ khóa sản phẩm và bài viết</description>
+	<config>
+		<fields name="params">
+			<field
+					name="showtagconent"
+					type="radio"
+					default="1"
+					label="Tags Bài Viết"
+					description="" >
+					<option value="1">Bật</option>
+					<option value="0">Tắt</option>
+				</field>
+			
+			<field name="maxtag" type="text"
+					default="20"
+					label="Max Tags"
+					description="Số lượng tags hiển thị" />
+			<field name="width" type="text"
+					default="200"
+					label="Width module"
+					description="Chiều rộng module" />
+			<field name="height" type="text"
+					default="200"
+					label="Height module"
+					description="Chiều cao module" />
+			<field name="textcolor" type="text"
+					default="#ADF"
+					label="Color Text"
+					description="Màu thẻ tags" />
+			<field name="textcolorhover" type="text"
+					default="#000"
+					label="Color Hover"
+					description="Số lượng tags khi rê chuột" />
+
+		</fields>
+	</config>
+</extension>

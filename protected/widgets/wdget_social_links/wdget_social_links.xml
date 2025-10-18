@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdget_social_links</name>
+	<title>Social ==> Chức năng liên kết mạng xã hội</title>
+	<author>Trần Ánh</author>
+	<creationDate>2015</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển thị link mạng xã hội</description>
+	<config>
+		<fields name="params">
+				<field
+					name="facebook"
+					type="text"
+					label="Facebook"
+					description="Facebook" />
+				<field
+					name="twitter"
+					type="text"
+					label="Twitter"
+					default=""
+					description="Twitter" />
+			<field
+					name="linkedin"
+					type="text"
+					default=""
+					label="Linkedin"
+					description="" />
+			<field
+					name="youtube"
+					type="text"
+					default=""
+					label="Youtube"
+					description="" />
+			<field
+					name="email"
+					type="text"
+					default=""
+					label="Email"
+					description="" />
+		</fields>
+	</config>
+</extension>

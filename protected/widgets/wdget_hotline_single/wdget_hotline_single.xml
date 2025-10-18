@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>wdget_hotline_single</name>
+	<title>Support => Hiển thị Hotline hỗ trợ Single</title>
+	<author>Trần Ánh</author>
+	<creationDate>2015</creationDate>
+	<copyright>Tran Anh</copyright>
+	<license>Only Tran Anh</license>
+	<authorEmail>anhtranit@gmail.com</authorEmail>
+	<authorUrl>http://trananhit.com</authorUrl>
+	<version>1.0</version>
+	<description>Hiển thị Form đặt phòng</description>
+	<config>
+		<fields name="params">
+				<field
+					name="phonenumber"
+					type="text"
+					label="Điện thoại"
+					description="Điện thoại" />
+				<field
+					name="left"
+					type="text"
+					label="Left PX"
+					default="10"
+					description="Left PX" />
+			<field
+					name="bottom"
+					type="text"
+					default="10"
+					label="Bottom PX"
+					description="" />
+		</fields>
+	</config>
+</extension>

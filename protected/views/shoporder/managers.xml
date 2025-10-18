@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension>
+	<name>Kiểm tra đơn hàng => Kiểm tra đơn hàng của khách hàng</name>
+	<controller>shoporder</controller>
+	<action>managers</action>
+	<description>Khách kiểm tra đơn hàng đã mua</description>
+	<config>
+		<fields name="params">
+			
+			<field name="headertext" type="text"
+					default=""
+					label="Head Text"
+					description="Head Text" />
+			
+		</fields>
+	</config>
+</extension>
